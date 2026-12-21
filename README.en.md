@@ -1,6 +1,6 @@
 # Embedded Vision Skills
 
-A collection of **18 Agent Skills** for embedded computer vision, MaixCAM deployment, and YOLO data engineering, plus one document-automation skill.
+A collection of **17 Agent Skills** for embedded computer vision, MaixCAM deployment, and YOLO data engineering.
 
 These are not tutorial summaries. Each skill is an operating manual distilled from real project failures — every conclusion maps to an actual test, every parameter is annotated with why it has that value. The single goal: **you never debug the same problem twice.**
 
@@ -16,7 +16,6 @@ These are not tutorial summaries. Each skill is an operating manual distilled fr
 | **Dataset construction** | Camera photos → YOLO annotations → platform-importable ZIP, with format conversion and augmentation |
 | **Embedded engineering** | MaixCAM networking, offline verification, class-table refactoring, camera calibration analysis |
 | **Methodology** | Source-level facts on YOLO training params, incremental improvement loops without labeled ground truth |
-| **Document & presentation** | PPTX courseware → interactive SVG/HTML deck: video lightbox, step-by-step reveal, memory flip game, fisheye magnifier |
 
 ---
 
@@ -78,12 +77,6 @@ Manual install: copy `skills/<area>/<skill-name>/` to your skills directory, dro
 |---|---|
 | [yolo-train-tuning](skills/methodology/yolo-train-tuning/) | Source-level facts on batch limits, `nbs` gradient accumulation, early-stopping × `cos_lr` coupling, and why negative samples can lower mAP |
 | [vision-free-truth-incremental](skills/methodology/vision-free-truth-incremental/) | How to find "free ground truth" already present in your pipeline and build a self-improving loop when you have 10¹–10² samples and no labels |
-
-### `skills/office-automation/` — Document & presentation
-
-| Skill | Problem it solves |
-|---|---|
-| [pptx-to-svg-deck](skills/office-automation/pptx-to-svg-deck/) | Chinese courseware PPTX → single-folder interactive SVG/HTML deck: click-to-zoom videos, question-before-answer steps, 30s memory flip game, per-character fisheye magnifier, plus page-diff and overlap audit scripts |
 
 ---
 
